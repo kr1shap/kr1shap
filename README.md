@@ -13,10 +13,9 @@ I'm a third-year student at the University of Toronto, studying computer science
 
 ## some things that i do
 
-- iOS, mobile & software development
-- a lot of design & marketing for some super cool clubs; UofT Machine Intelligence Team, Women in cs @ UTSC and design @ GenAI Genesis
+- iOS, mobile & backend (i am not a depressed Oracle Java dev plz) development
+- a lot of design & marketing for some super cool clubs; UofT Machine Intelligence Team
 - as well, sr. software developer @ UofT Blueprint, internal tool developer @ UofT Machine Intelligence Team (refining our discord bot!).
-- searching for summer '27 internships ( aka manifesting ). Reach out to me if interested!
 - wasting my money 
 
 website: [my website](https://krisha.dev)
