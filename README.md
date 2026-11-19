@@ -13,9 +13,9 @@ I'm a third-year student at the University of Toronto, studying computer science
 
 ## some things that i do
 
-- iOS, mobile & backend (i am not a depressed Oracle Java dev plz) development
-- a lot of design & marketing for some super cool clubs; UofT Machine Intelligence Team
-- as well, sr. software developer @ UofT Blueprint, internal tool developer @ UofT Machine Intelligence Team (refining our discord bot!).
+- iOS, mobile & backend (whatever you say i'll do) development
+- a lot of design & marketing for some super cool clubs
+- sr. software developer @ UofT Blueprint, internal tool developer @ UofT Machine Intelligence Team
 - wasting my money 
 
 website: [my website](https://krisha.dev)
